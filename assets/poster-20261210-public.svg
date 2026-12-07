@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="1132" viewBox="0 0 800 1132">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&amp;family=Noto+Sans+SC:wght@400;500;700;900&amp;family=Noto+Serif+SC:wght@900&amp;display=swap');
+      .mono { font-family: 'IBM Plex Mono', 'Consolas', monospace; }
+      .sans { font-family: 'Noto Sans SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif; }
+      .serif-heavy { font-family: 'Noto Serif SC', 'Source Han Serif SC', 'SimSun', serif; font-weight: 900; }
+    </style>
+    <clipPath id="poster-bounds">
+      <rect x="0" y="0" width="800" height="1132"/>
+    </clipPath>
+    <!-- Series typographic DNA: Archivo Black glyph outlines -->
+    <path id="glyph_0" d="M.33399964 .69999697C.44132997 .69999697 .51683047 .6694946 .5605011 .60849 .60417178 .54749557 .6260071 .45933024 .6260071 .34399415 .6260071 .22866822 .60417178 .14050293 .5605011 .07949829 .51683047 .018503825 .44132997-.011993408 .33399964-.011993408 .22599793-.011993408 .15016175 .018503825 .10649109 .07949829 .062830608 .14050293 .041000368 .22866822 .041000368 .34399415 .041000368 .45933024 .062830608 .54749557 .10649109 .60849 .15016175 .6694946 .22599793 .69999697 .33399964 .69999697M.33399964 .56500247C.29933167 .56500247 .2746633 .55166628 .2599945 .5249939 .24533589 .4983317 .23800659 .45466615 .23800659 .3939972V.29499818C.23800659 .23366802 .24533589 .18966675 .2599945 .16299439 .2746633 .1363322 .29933167 .1230011 .33399964 .1230011 .3686676 .1230011 .39300028 .1363322 .40699769 .16299439 .4209951 .18966675 .42799378 .23366802 .42799378 .29499818V.3939972C.42799378 .45532737 .4209951 .49916078 .40699769 .52549746 .39300028 .5518341 .3686676 .56500247 .33399964 .56500247Z"/>
+    <path id="glyph_1" d="M.6239929 .15400696V0H.10499573V.15400696H.26800538V.46499635H.10499573V.58099368C.14966329 .583669 .19966126 .59550479 .25498963 .61650088 .31032817 .63749697 .35866294 .6616618 .3999939 .68899539H.46699525V.15400696H.6239929Z"/>
+    <path id="glyph_2" d="M.34599305 .69999697C.399999 .69999697 .44683329 .6914978 .48649598 .6744995 .5261688 .6575012 .5568339 .6333313 .5784912 .60198977 .6001587 .5706584 .61099246 .5343272 .61099246 .49299623 .61099246 .45433045 .6013234 .41933189 .5819855 .3880005 .56265768 .3566691 .538325 .32899986 .5089874 .30499269 .47966004 .2809957 .43933106 .2516632 .3880005 .21699524 .35933433 .19832866 .33599855 .18233235 .31799317 .16900635H.6190033V0H.04899597V.04800415C.04899597 .083333339 .05716451 .11483256 .07350159 .14250183 .08983866 .1701711 .11367289 .19800313 .14500427 .22599793 .17699687 .2540029 .22299703 .29200236 .28300477 .33999635 .33099876 .3780009 .36465965 .40700279 .38398744 .42700196 .4033254 .44700114 .41299439 .46666465 .41299439 .48599244 .41299439 .506663 .40582786 .523997 .39149476 .5379944 .37716166 .55200198 .35566203 .55900576 .32699586 .55900576 .29699708 .55900576 .2733307 .55033877 .2559967 .53300479 .23866272 .5156708 .22999573 .4930013 .22999573 .46499635V.44500733H.052001954C.051330568 .45033775 .050994874 .45766703 .050994874 .46699525 .050994874 .5389964 .076161708 .59583029 .12649536 .63749697 .17682903 .67916366 .24999492 .69999697 .34599305 .69999697Z"/>
+    <path id="glyph_4" d="M.41099549 .69999697C.40633647 .665329 .39034019 .62216189 .3630066 .5704956 .335673 .51882937 .30317179 .4671631 .26550294 .41549684 .22783406 .36383058 .19266765 .32132975 .16000366 .28799439H.3580017V.43099977C.37867228 .4603373 .39967347 .49500529 .42100526 .53500369 .44233705 .575002 .45633445 .6080017 .46299745 .6340027H.54800418V.28799439H.6439972V.14100647H.54800418V0H.3580017V.14100647H.022994996V.2899933C.058995565 .34199525 .09466044 .40499369 .12998963 .47898866 .16532898 .5529938 .19366455 .6266632 .21499634 .69999697H.41099549Z"/>
+    <path id="glyph_A" d="M.53500369 0 .5059967 .09700012H.2649994L.23599243 0H.009994507L.2610016 .68800356H.5180054L.7689972 0H.53500369M.31100465 .25100709H.4600067L.3880005 .4960022H.3840027L.31100465 .25100709Z"/>
+    <path id="glyph_I" d="M.083999637 0V.68800356H.30499269V0H.083999637Z"/>
+    <path id="glyph_S" d="M.3630066 .69999697C.45099894 .69999697 .5233256 .6821645 .5799866 .64649966 .6366577 .6108348 .6656647 .5580037 .66700747 .4880066V.47599793H.4600067V.47999574C.4600067 .4999949 .45267234 .5166626 .43800355 .5299988 .42333476 .54333499 .40100099 .55000308 .3710022 .55000308 .34166465 .55000308 .319163 .54566958 .3034973 .53700259 .28783164 .5283356 .27999879 .5176697 .27999879 .5050049 .27999879 .4869995 .29066468 .47366334 .31199647 .46499635 .33332826 .45632936 .36766053 .44733177 .4149933 .43800355 .47033183 .42667137 .51583358 .4148356 .5514984 .40249635 .58716329 .39016725 .61832687 .3700002 .644989 .34199525 .6716614 .31400047 .68533328 .27600099 .68600466 .22799683 .68600466 .14666748 .65850326 .08633423 .60350039 .04699707 .5484975 .0076700847 .47499595-.011993408 .3829956-.011993408 .27566529-.011993408 .19216411 .0060017907 .13249207 .041992189 .0728302 .07799276 .042999269 .1416626 .042999269 .23300171H.2519989C.2519989 .19833374 .2609965 .17516582 .2789917 .16349793 .29699708 .15183003 .32500205 .1459961 .3630066 .1459961 .39100138 .1459961 .41416423 .148997 .43249513 .15499878 .45083619 .16100057 .4600067 .17333476 .4600067 .19200135 .4600067 .20866394 .44983927 .22116089 .4295044 .22949219 .40916953 .23783367 .37600199 .2466685 .33000184 .2559967 .27400209 .26800028 .22766622 .28050233 .19099427 .2935028 .15433248 .3065033 .1223348 .32800294 .09500122 .3580017 .06766764 .3880005 .054000856 .42866517 .054000856 .47999574 .054000856 .55533346 .08316549 .6108348 .14149475 .64649966 .19983419 .6821645 .27367149 .69999697 .3630066 .69999697Z"/>
+  </defs>
+
+  <g clip-path="url(#poster-bounds)">
+    <!-- Warm Archival Paper Background -->
+    <rect x="0" y="0" width="800" height="1132" fill="#F2EEE5"/>
+
+    <!-- Top Edition Accent Strip (Vermilion + Cobalt dual bar) -->
+    <rect x="61" y="44" width="540" height="3.5" fill="#191712"/>
+    <rect x="601" y="44" width="92" height="3.5" fill="#D94226"/>
+    <rect x="693" y="44" width="56" height="3.5" fill="#1E3FBF"/>
+
+    <!-- Corner Registration Crosshairs (+) -->
+    <g fill="#191712">
+      <rect x="33.4" y="23" width="1.8" height="23"/>
+      <rect x="23" y="33.4" width="23" height="1.8"/>
+      <rect x="774.4" y="23" width="1.5" height="23"/>
+      <rect x="764" y="33.4" width="23" height="1.8"/>
+      <rect x="33.4" y="1093" width="1.8" height="22"/>
+      <rect x="23" y="1103.4" width="23" height="1.5"/>
+      <rect x="774.4" y="1093" width="1.5" height="22"/>
+      <rect x="764" y="1103.4" width="23" height="1.5"/>
+    </g>
+
+    <!-- Top Header Bar -->
+    <text x="61" y="75" fill="#191712" class="mono" font-size="10.5" font-weight="600" letter-spacing="2.4">AI FOR SCIENCE × MATERIALS &amp; BIOMEDICINE</text>
+    <!-- Vol.02 Stamp Pill -->
+    <rect x="544" y="60.5" width="68" height="19" rx="2" fill="#D94226"/>
+    <text x="578" y="73.5" fill="#F2EEE5" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.5" text-anchor="middle">VOL.02</text>
+    <text x="749" y="75" fill="#191712" class="sans" font-size="10.5" font-weight="700" letter-spacing="2.2" text-anchor="end">技术分享会 · 2026</text>
+    <line x1="61" y1="90.5" x2="749" y2="90.5" stroke="#191712" stroke-width="1.2"/>
+
+    <!-- Hero Section: Evolved Bauhaus Geometric Composition (Agent Round-Trip Loop) + AI4S -->
+    <!-- Right-side Request-Response Round-Trip Geometric Graphic -->
+    <g>
+      <!-- Outer dashed orbital ring (Agent Round-Trip) -->
+      <circle cx="665" cy="216" r="114" stroke="#191712" stroke-width="1.2" stroke-dasharray="5,5" fill="none" opacity="0.55"/>
+      <!-- Upper-right Vermilion Half-Disc / Bauhaus Circle -->
+      <circle cx="704" cy="184" r="88" fill="#D94226"/>
+      <!-- Lower-left Intersecting Cobalt Blue Ring & Node -->
+      <circle cx="620" cy="252" r="52" fill="#1E3FBF" opacity="0.92"/>
+      <!-- Inner Cream Core & Round-Trip Loop Arrows -->
+      <circle cx="620" cy="252" r="24" fill="#F2EEE5"/>
+      <path d="M 620 184 C 660 184, 686 210, 686 252" stroke="#F2EEE5" stroke-width="2.2" fill="none"/>
+      <polygon points="686,256 681,246 691,246" fill="#F2EEE5"/>
+      <rect x="622" y="304" width="128" height="15" fill="#F2EEE5"/>
+      <text x="746" y="315" fill="#787263" class="mono" font-size="8.5" font-weight="600" letter-spacing="1.5" text-anchor="end">REQ ⇄ AGENT ⇄ LLM</text>
+    </g>
+
+    <!-- Giant Archivo Black 'AI4S' with Vermilion '4' for Vol.02 identity -->
+    <use xlink:href="#glyph_A" transform="matrix(212, 0, 0, -212, 60.9, 298)" fill="#191712"/>
+    <use xlink:href="#glyph_I" transform="matrix(212, 0, 0, -212, 223.8, 298)" fill="#191712"/>
+    <use xlink:href="#glyph_4" transform="matrix(212, 0, 0, -212, 304.2, 298)" fill="#D94226"/>
+    <use xlink:href="#glyph_S" transform="matrix(212, 0, 0, -212, 443.6, 298)" fill="#191712"/>
+
+    <!-- Serif Main Subtitle with Distinctive Series-02 Framing -->
+    <text x="61" y="398" fill="#191712" class="serif-heavy" font-size="63" letter-spacing="1.5">科研实战与<tspan fill="#1E3FBF">Agent</tspan>浅析</text>
+
+    <!-- Dual Square Accent + English Sub-header -->
+    <rect x="61" y="419" width="9" height="9" fill="#D94226"/>
+    <rect x="74" y="419" width="9" height="9" fill="#1E3FBF"/>
+    <text x="93" y="427.5" fill="#191712" class="mono" font-size="10" font-weight="500" letter-spacing="2.3">PRACTICAL AI4S &amp; AGENT ROUND-TRIP ARCHITECTURE · SEMINAR 02</text>
+
+    <!-- Heavy Rule + Repeating Ticker Line (evolved from Vol.01 poster source) -->
+    <rect x="61" y="446" width="688" height="4.2" fill="#191712"/>
+    <text x="61" y="466" fill="#787263" class="mono" font-size="9.5" letter-spacing="3.1">AGENT HARNESS · REQUEST ROUND-TRIP · AI4S IN PRACTICE · AGENT HARNESS</text>
+
+    <!-- Intro Description with Left Vertical Accent Bar -->
+    <rect x="61" y="482" width="3.5" height="50" fill="#1E3FBF"/>
+    <text x="78" y="500" fill="#191712" class="sans" font-size="13.8" font-weight="500" letter-spacing="0.3">
+      延续首期环境搭建基础，本期聚焦 <tspan fill="#D94226" class="mono" font-weight="700">AI4S</tspan> 科研任务实战演练，并特邀厦门大学材料学院
+    </text>
+    <text x="78" y="527" fill="#191712" class="sans" font-size="13.8" font-weight="500" letter-spacing="0.3">
+      <tspan font-weight="700">毕晟教授</tspan>团队分享主流大模型与 <tspan fill="#1E3FBF" class="mono" font-weight="700">Agent</tspan> 软件选型经验，深度拆解单次请求往返链路。
+    </text>
+
+    <!-- Speakers & Agenda Section Header -->
+    <rect x="61" y="552" width="9" height="9" fill="#191712"/>
+    <text x="79" y="561" fill="#191712" class="sans" font-size="10" font-weight="700" letter-spacing="2.2">议程与主讲嘉宾 <tspan class="mono" font-weight="600">SESSIONS &amp; SPEAKERS</tspan></text>
+    <text x="749" y="561" fill="#787263" class="mono" font-size="9.5" font-weight="500" letter-spacing="1.5" text-anchor="end">TWO SESSIONS · 120 MIN</text>
+    <line x1="61" y1="572" x2="749" y2="572" stroke="#191712" stroke-width="1.5"/>
+
+    <!-- ==================== SESSION 01 ==================== -->
+    <use xlink:href="#glyph_0" transform="matrix(24, 0, 0, -24, 60.9, 632)" fill="#1E3FBF"/>
+    <use xlink:href="#glyph_1" transform="matrix(24, 0, 0, -24, 76.9, 632)" fill="#1E3FBF"/>
+    <text x="61" y="650" fill="#787263" class="mono" font-size="8.5" font-weight="600" letter-spacing="1">SESSION 1</text>
+
+    <text x="122" y="622" fill="#191712" class="sans" font-size="26" font-weight="900" letter-spacing="3">徐皓玮</text>
+    <text x="122" y="647" fill="#787263" class="sans" font-size="11.5" font-weight="500" letter-spacing="0.5">北京大学医学技术研究院 · 博士生</text>
+
+    <!-- Right Topic Box for Session 01 -->
+    <rect x="398" y="589" width="351" height="68" fill="#EAE4D7" rx="2"/>
+    <rect x="398" y="589" width="4" height="68" fill="#1E3FBF"/>
+    <text x="416" y="612" fill="#1E3FBF" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.6">PRACTICAL DEMO · 补讲实战篇</text>
+    <text x="416" y="639" fill="#191712" class="sans" font-size="17" font-weight="900" letter-spacing="0.8">AI4S 实战<tspan fill="#787263" font-size="12" font-weight="500">（科研工作流与任务实操）</tspan></text>
+
+    <line x1="61" y1="675" x2="749" y2="675" stroke="#191712" stroke-width="1.2"/>
+
+    <!-- ==================== SESSION 02 (KEYNOTE SPOTLIGHT) ==================== -->
+    <use xlink:href="#glyph_0" transform="matrix(24, 0, 0, -24, 60.9, 745)" fill="#D94226"/>
+    <use xlink:href="#glyph_2" transform="matrix(24, 0, 0, -24, 76.9, 745)" fill="#D94226"/>
+    <text x="61" y="763" fill="#D94226" class="mono" font-size="8.5" font-weight="700" letter-spacing="1">SESSION 2</text>
+
+    <!-- Highlighted Special Guest Card for Prof. Bi Sheng -->
+    <rect x="118" y="689" width="264" height="82" fill="#EAE4D7" rx="2"/>
+    <rect x="118" y="689" width="4.5" height="82" fill="#D94226"/>
+    <!-- Special Guest Pill Badge -->
+    <rect x="132" y="698" width="174" height="18" rx="2" fill="#D94226"/>
+    <text x="139" y="710.5" fill="#F2EEE5" class="sans" font-size="9.5" font-weight="700" letter-spacing="1.2">★ 特邀嘉宾 · <tspan class="mono" font-size="9">INVITED GUEST</tspan></text>
+
+    <!-- Highlighted Name: 毕晟 教授 -->
+    <text x="132" y="744" fill="#191712" class="sans" font-size="28" font-weight="900" letter-spacing="2">毕晟 <tspan fill="#D94226" font-size="18" font-weight="900" letter-spacing="1">教授</tspan></text>
+    <text x="132" y="763" fill="#191712" class="sans" font-size="11.5" font-weight="700" letter-spacing="0.6">厦门大学材料学院</text>
+
+    <!-- Co-presenting Students -->
+    <text x="122" y="794" fill="#191712" class="sans" font-size="15" font-weight="700" letter-spacing="0.6">
+      <tspan fill="#787263" font-size="11.5" font-weight="600">共同主讲 · </tspan>龚玉雷 · 宋卓奇<tspan fill="#787263" font-size="11" font-weight="500">（课题组研究生）</tspan>
+    </text>
+
+    <!-- Right Topic Cards for Session 02 -->
+    <rect x="398" y="689" width="351" height="52" fill="#EAE4D7" rx="2"/>
+    <rect x="398" y="689" width="4" height="52" fill="#D94226"/>
+    <text x="414" y="709" fill="#D94226" class="mono" font-size="9" font-weight="700" letter-spacing="1.5">TOPIC 01 · MODELS &amp; HARNESS</text>
+    <text x="414" y="730" fill="#191712" class="sans" font-size="15.5" font-weight="900" letter-spacing="0.5">1. 主流模型与 Agent 软件分享</text>
+
+    <rect x="398" y="749" width="351" height="52" fill="#EAE4D7" rx="2"/>
+    <rect x="398" y="749" width="4" height="52" fill="#1E3FBF"/>
+    <text x="414" y="769" fill="#1E3FBF" class="mono" font-size="9" font-weight="700" letter-spacing="1.5">TOPIC 02 · REQUEST ROUND-TRIP</text>
+    <text x="414" y="790" fill="#191712" class="sans" font-size="15.5" font-weight="900" letter-spacing="0.5">2. Agent 单次请求往返链路浅析</text>
+
+    <line x1="61" y1="815.5" x2="749" y2="815.5" stroke="#191712" stroke-width="1.5"/>
+
+    <!-- ==================== PELICAN ON A BICYCLE BAND ==================== -->
+    <!-- Left geometric ornament + Website URL in band -->
+    <g transform="translate(61, 845)">
+      <circle cx="14" cy="15" r="13" stroke="#191712" stroke-width="1.2" fill="none"/>
+      <circle cx="26" cy="15" r="13" stroke="#D94226" stroke-width="1.2" fill="none"/>
+      <text x="50" y="11" fill="#787263" class="sans" font-size="8.5" font-weight="700" letter-spacing="1.6">系列网页 · <tspan class="mono" font-weight="600">SEMINAR WEBSITE</tspan></text>
+      <text x="50" y="26" fill="#1E3FBF" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.3">https://mengxiangxi.info/ai4s-seminar/</text>
+    </g>
+
+    <!-- Original Pelican Riding a Bicycle SVG (wheels rest right on y=904.5 line) -->
+    <g transform="translate(418, 814.5) scale(0.98)">
+
+    <!-- Motion breeze lines -->
+    <g stroke="#191712" stroke-width="1.8" stroke-linecap="round" opacity="0.45">
+      <line x1="2" y1="52" x2="16" y2="52"/>
+      <line x1="0" y1="64" x2="11" y2="64"/>
+      <line x1="4" y1="76" x2="13" y2="76"/>
+    </g>
+
+    <!-- Bicycle Wheels (ground at y=92, radius=16, centers at y=76) -->
+    <g stroke="#191712" fill="none">
+      <!-- Rear wheel (cx=32, cy=76, r=15.5) -->
+      <circle cx="32" cy="76" r="15.5" stroke-width="2.8"/>
+      <circle cx="32" cy="76" r="11.5" stroke-width="0.9" opacity="0.35"/>
+      <line x1="32" y1="60.5" x2="32" y2="91.5" stroke-width="0.9" opacity="0.4"/>
+      <line x1="16.5" y1="76" x2="47.5" y2="76" stroke-width="0.9" opacity="0.4"/>
+      <line x1="21" y1="65" x2="43" y2="87" stroke-width="0.9" opacity="0.4"/>
+      <line x1="43" y1="65" x2="21" y2="87" stroke-width="0.9" opacity="0.4"/>
+
+      <!-- Front wheel (cx=96, cy=76, r=15.5) -->
+      <circle cx="96" cy="76" r="15.5" stroke-width="2.8"/>
+      <circle cx="96" cy="76" r="11.5" stroke-width="0.9" opacity="0.35"/>
+      <line x1="96" y1="60.5" x2="96" y2="91.5" stroke-width="0.9" opacity="0.4"/>
+      <line x1="80.5" y1="76" x2="111.5" y2="76" stroke-width="0.9" opacity="0.4"/>
+      <line x1="85" y1="65" x2="107" y2="87" stroke-width="0.9" opacity="0.4"/>
+      <line x1="107" y1="65" x2="85" y2="87" stroke-width="0.9" opacity="0.4"/>
+    </g>
+
+    <!-- Webbed Back Leg (reaching down-back pedal at 54,84) -->
+    <path d="M 53 53 L 50 69 L 54 84" stroke="#D94226" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M 50 84 L 59 84 L 56 81 Z" fill="#D94226"/>
+
+    <!-- Bicycle Diamond Frame (Cobalt Blue #1E3FBF) -->
+    <g stroke="#1E3FBF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <!-- Chainstay & Seatstay -->
+      <line x1="32" y1="76" x2="58" y2="76"/>
+      <line x1="32" y1="76" x2="47" y2="48"/>
+      <!-- Seat tube & Down tube & Top tube -->
+      <line x1="58" y1="76" x2="45" y2="44"/>
+      <line x1="58" y1="76" x2="82" y2="48"/>
+      <line x1="47" y1="48" x2="82" y2="48"/>
+      <!-- Front Fork & Stem/Handlebar -->
+      <line x1="96" y1="76" x2="80" y2="37"/>
+    </g>
+    <!-- Handlebar & Saddle in Dark Ink -->
+    <path d="M 80 37 L 79 32 L 71 32 C 69 32 69 35 71 35" stroke="#191712" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M 39 44 L 51 44" stroke="#191712" stroke-width="3.4" stroke-linecap="round"/>
+
+    <!-- Crankset & Hubs -->
+    <circle cx="32" cy="76" r="2.4" fill="#191712"/>
+    <circle cx="96" cy="76" r="2.4" fill="#191712"/>
+    <circle cx="58" cy="76" r="4.2" stroke="#191712" stroke-width="2.2" fill="#F2EEE5"/>
+    <line x1="54" y1="84" x2="63" y2="67" stroke="#191712" stroke-width="2.0" stroke-linecap="round"/>
+    <line x1="51" y1="84" x2="57" y2="84" stroke="#191712" stroke-width="2.2" stroke-linecap="round"/>
+
+    <!-- Webbed Front Leg (reaching up-front pedal at 63,67) -->
+    <path d="M 57 52 L 66 58 L 63 67" stroke="#D94226" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M 59 67 L 69 67 L 65 64 Z" fill="#D94226"/>
+    <line x1="60" y1="67.5" x2="67" y2="67.5" stroke="#191712" stroke-width="2.2" stroke-linecap="round"/>
+
+    <!-- Pelican Plump Body & Tail & S-Neck (Cream fill #F2EEE5, Ink outline #191712) -->
+    <path d="M 25 38
+             L 17 34 L 22 42 L 18 45
+             C 24 49, 34 54, 48 54
+             C 60 54, 67 47, 67 37
+             C 67 30, 62 24, 61 18
+             C 60 13, 65 8, 71 8
+             C 76 8, 79 11, 79 15
+             C 76 17, 73 20, 72 25
+             C 71 31, 69 34, 60 36
+             C 51 37, 36 39, 25 38 Z"
+          fill="#F2EEE5" stroke="#191712" stroke-width="2.5" stroke-linejoin="round"/>
+
+    <!-- Pelican Head Crest Tuft -->
+    <path d="M 65 9 L 59 6 M 63 12 L 57 10" stroke="#191712" stroke-width="2.0" stroke-linecap="round"/>
+
+    <!-- Pelican Wing Gripping Handlebar + Layered Feather Detail -->
+    <path d="M 42 37 C 50 32, 62 31, 73 32 C 67 41, 56 46, 44 45 C 39 44, 38 40, 42 37 Z"
+          fill="#F2EEE5" stroke="#191712" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M 45 41 C 52 41, 59 38, 65 34" stroke="#191712" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+
+    <!-- Pelican Iconic Gular Pouch (喉囊 - Warm Vermilion #D94226) -->
+    <path d="M 76 14
+             C 79 29, 98 31, 111 15
+             L 76 14 Z"
+          fill="#D94226" stroke="#191712" stroke-width="2.2" stroke-linejoin="round"/>
+    <!-- Pouch subtle contour crease -->
+    <path d="M 82 18 C 87 24, 97 24, 104 17" stroke="#F2EEE5" stroke-width="1.3" stroke-linecap="round" fill="none" opacity="0.75"/>
+
+    <!-- Pelican Long Upper Mandible (Beak) with Hooked Tip -->
+    <path d="M 76 11
+             L 112 13
+             C 114 13, 115 15, 113 17
+             L 111 15
+             L 76 14 Z"
+          fill="#F2EEE5" stroke="#191712" stroke-width="2.2" stroke-linejoin="round"/>
+
+    <!-- Pelican Eye -->
+    <circle cx="71.5" cy="12.5" r="2.2" fill="#191712"/>
+    <circle cx="72.2" cy="11.9" r="0.7" fill="#F2EEE5"/>
+
+    <!-- Little Aviator Scarf / Collar in Cobalt Blue -->
+    <path d="M 61 25 L 72 27 L 70 31 L 59 28 Z" fill="#1E3FBF"/>
+    <path d="M 61 26 L 49 23 L 51 28 Z" fill="#1E3FBF"/>
+
+    </g>
+
+    <!-- Signature: Gemini 4 Argon -->
+    <text x="554" y="873" fill="#787263" class="mono" font-size="7.5" font-weight="500" letter-spacing="0.5">Created by</text>
+    <text x="554" y="885" fill="#191712" class="mono" font-size="8" font-weight="700" letter-spacing="0.4">Gemini 4 Argon</text>
+    <text x="554" y="896" fill="#787263" class="mono" font-size="7" letter-spacing="0.5">pelican-on-bike.svg</text>
+
+    <!-- Intersecting Geometric Accent on Right -->
+    <circle cx="702" cy="838" r="40" stroke="#D94226" stroke-width="2" fill="none"/>
+    <circle cx="702" cy="838" r="6" fill="#1E3FBF"/>
+
+    <!-- ==================== DATE / TIME & MEETING ID GRID ==================== -->
+    <line x1="61" y1="904.5" x2="749" y2="904.5" stroke="#191712" stroke-width="1.5"/>
+    <line x1="381.5" y1="904.5" x2="381.5" y2="1042.5" stroke="#191712" stroke-width="1.2"/>
+    <line x1="61" y1="1042.5" x2="749" y2="1042.5" stroke="#191712" stroke-width="1.5"/>
+
+    <!-- Left Column: Date / Time -->
+    <rect x="61" y="928" width="6" height="6" fill="#1E3FBF"/>
+    <text x="74" y="935" fill="#191712" class="sans" font-size="10" font-weight="700" letter-spacing="2.2">时间 <tspan class="mono" font-weight="600">DATE / TIME</tspan></text>
+    <text x="61" y="968" fill="#191712" class="mono" font-size="17" font-weight="700" letter-spacing="0.6">2026.12.10 <tspan class="sans" font-size="15.5" font-weight="900">周四</tspan></text>
+    <rect x="61" y="982" width="142" height="24" rx="2" fill="#191712"/>
+    <text x="132" y="998.5" fill="#F2EEE5" class="mono" font-size="13.5" font-weight="700" letter-spacing="1.2" text-anchor="middle">15:00 – 17:00</text>
+    <text x="213" y="998" fill="#787263" class="mono" font-size="10" font-weight="600">UTC+8</text>
+
+    <!-- Right Column: Meeting ID + Vector Barcode -->
+    <rect x="416" y="928" width="6" height="6" fill="#D94226"/>
+    <text x="429" y="935" fill="#191712" class="sans" font-size="10" font-weight="700" letter-spacing="2.2">会议号 <tspan class="mono" font-weight="600">MEETING ID</tspan></text>
+    <text x="416" y="974" fill="#191712" class="sans" font-size="15.5" font-weight="700" letter-spacing="0.6">腾讯会议 <tspan fill="#1E3FBF" class="mono" font-size="22" font-weight="700" letter-spacing="1.8" fill="#787263">***-***-***</tspan></text>
+    <g>
+    <rect x="416" y="995" width="3.5" height="22" fill="#191712"/>
+    <rect x="421.5" y="995" width="1.5" height="22" fill="#191712"/>
+    <rect x="425.5" y="995" width="4" height="22" fill="#191712"/>
+    <rect x="432" y="995" width="1.5" height="22" fill="#191712"/>
+    <rect x="436" y="995" width="1.5" height="22" fill="#191712"/>
+    <rect x="440" y="995" width="3" height="22" fill="#191712"/>
+    <rect x="446" y="995" width="1.5" height="22" fill="#191712"/>
+    <rect x="450" y="995" width="4.5" height="22" fill="#191712"/>
+    <rect x="457" y="995" width="1.5" height="22" fill="#191712"/>
+    <rect x="461" y="995" width="3" height="22" fill="#191712"/>
+    <rect x="466" y="995" width="1.5" height="22" fill="#191712"/>
+    <rect x="470" y="995" width="1.5" height="22" fill="#191712"/>
+    <rect x="474" y="995" width="4" height="22" fill="#191712"/>
+    <rect x="481" y="995" width="1.5" height="22" fill="#191712"/>
+    <rect x="485" y="995" width="3" height="22" fill="#191712"/>
+    <rect x="490" y="995" width="1.5" height="22" fill="#191712"/>
+    <rect x="494" y="995" width="3" height="22" fill="#191712"/>
+    <rect x="500" y="995" width="1.5" height="22" fill="#191712"/>
+    <rect x="504" y="995" width="4.5" height="22" fill="#191712"/>
+    <rect x="511" y="995" width="1.5" height="22" fill="#191712"/>
+    <rect x="515" y="995" width="1.5" height="22" fill="#191712"/>
+    <rect x="519" y="995" width="3" height="22" fill="#191712"/>
+    <rect x="525" y="995" width="1.5" height="22" fill="#191712"/>
+    <rect x="529" y="995" width="4" height="22" fill="#191712"/>
+    <rect x="535" y="995" width="1.5" height="22" fill="#191712"/>
+    <rect x="539" y="995" width="3" height="22" fill="#191712"/>
+    <rect x="544" y="995" width="1.5" height="22" fill="#191712"/>
+    <rect x="548" y="995" width="4.5" height="22" fill="#191712"/>
+    <rect x="555" y="995" width="1.5" height="22" fill="#191712"/>
+    <rect x="559" y="995" width="3" height="22" fill="#191712"/>
+    <rect x="564" y="995" width="1.5" height="22" fill="#191712"/>
+    <rect x="568" y="995" width="1.5" height="22" fill="#191712"/>
+    <rect x="572" y="995" width="3" height="22" fill="#191712"/>
+    <rect x="577" y="995" width="1.5" height="22" fill="#191712"/>
+    <rect x="581" y="995" width="3.5" height="22" fill="#191712"/>
+    </g>
+
+    <!-- ==================== CONTACT FOOTER ==================== -->
+    <text x="61" y="1072" fill="#191712" class="sans" font-size="10" font-weight="700" letter-spacing="2.2">联系人 <tspan class="mono" font-weight="600">CONTACT</tspan></text>
+    <text x="61" y="1097" fill="#191712" class="sans" font-size="12.5" font-weight="700" letter-spacing="0.5">孟祥溪 · <tspan class="mono" font-size="12" font-weight="500">mengxiangxi@pku.edu.cn</tspan></text>
+    <text x="749" y="1098" fill="#787263" class="mono" font-size="9.5" font-weight="600" letter-spacing="2.2" text-anchor="end">AI4S / VOL.02 / 2026 ※</text>
+  </g>
+</svg>

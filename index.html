@@ -1,10 +1,138 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AI4S Seminar</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="./favicon.ico">
+  <link rel="stylesheet" href="./css/w3.css">
+  <link rel="stylesheet" href="./css/mengfront.css">
+  <title>AI4S &amp; Agent 技术分享会 | Meng, Xiangxi</title>
 </head>
-<body>
+
+<body id="top">
+  <div class="w3-auto w3-mobile seminar-shell">
+    <!-- Top Header -->
+    <div class="w3-container w3-center">
+      <h1>AI4S &amp; Agent 技术分享会</h1>
+      <p>AI for Science 与智能体科研实践经验交流系列 · Seminar Series</p>
+    </div>
+
+    <!-- Navigation Bar (no per-issue links) -->
+    <div class="w3-mobile w3-center meng-color-theme">
+      <a href="https://mengxiangxi.info/" class="w3-bar-item w3-button">Meng, Xiangxi</a>
+      <a href="./index.html" class="w3-bar-item w3-button">首页 · Seminar Home</a>
+    </div>
+
+    <!-- Summary -->
+    <div class="w3-container w3-white" id="summary" style="margin-top: 16px;">
+      <h2>关于本系列 · Overview</h2>
+      <p>
+        本系列分享会面向生物医学、材料计算与分子影像等交叉学科课题组师生，围绕 <strong>AI for Science (AI4S)</strong> 与 <strong>Agent / Harness</strong> 科研实操展开持续性技术交流。活动旨在帮助课题组同学完成从“单轮对话式提问”向“工程化智能体协作”的思维转换，沉淀可复用的工作环境规范与上下文管理方法学。
+      </p>
+    </div>
+
+    <hr />
+
+    <!-- Event Quick Navigation -->
+    <div class="w3-container" id="contents">
+      <h3>历次活动 · Seminars</h3>
+      <div class="w3-row-padding w3-margin-bottom">
+        <div class="w3-col m6 s12">
+          <a href="./20261104.html" class="w3-button w3-block w3-left-align w3-hover-light-grey">
+            <strong>第一期（2026.11.04）</strong>｜AI4S 环境搭建与入门指引
+          </a>
+        </div>
+        <div class="w3-col m6 s12">
+          <a href="./20261210.html" class="w3-button w3-block w3-left-align w3-hover-light-grey">
+            <strong>第二期（2026.12.10）</strong>｜AI4S 科研实战与 Agent 浅析
+          </a>
+        </div>
+      </div>
+
+      <table class="w3-table w3-bordered w3-striped">
+        <thead>
+          <tr>
+            <th style="width: 110px;">期次</th>
+            <th style="width: 160px;">日期与时间</th>
+            <th>主题与主讲嘉宾</th>
+            <th style="width: 170px;">状态与归档页面</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>第一期</strong><br /><span class="w3-text-grey" style="font-size: 13px;">Vol. 01</span></td>
+            <td>2026-11-04（周三）<br />15:00–16:13</td>
+            <td>
+              <strong><a href="./20261104.html">AI4S 环境搭建与入门指引</a></strong><br />
+              <span style="font-size: 14.5px; color: #5a5a5a;">
+                Session 1：孟祥溪（自建 AI4S 环境与 5T4 虚拟筛选 Benchmark 实操）<br />
+                Session 2：刘俊杰（Nowledge Mem · MTS，Vibe Coding 与上下文管理）
+              </span>
+            </td>
+            <td>
+              <span class="seminar-badge seminar-badge-done">已办结</span><br />
+              <a href="./20261104.html#preview">预告与海报</a> ｜ <a href="./20261104.html#record">实况记录</a>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>第二期</strong><br /><span class="w3-text-grey" style="font-size: 13px;">Vol. 02</span></td>
+            <td>2026-12-10（周四）<br />15:00–17:00</td>
+            <td>
+              <strong><a href="./20261210.html">AI4S 科研实战与 Agent 浅析</a></strong><br />
+              <span style="font-size: 14.5px; color: #5a5a5a;">
+                Session 1：徐皓玮（北京大学医学技术研究院，AI4S 实战）<br />
+                Session 2：<em>毕晟 教授</em>（特邀嘉宾，厦门大学材料学院）及共同主讲 龚玉雷、宋卓奇（① 主流模型与 Agent 软件分享；② Agent 单次请求往返链路浅析）
+              </span>
+            </td>
+            <td>
+              <span class="seminar-badge seminar-badge-upcoming">即将举行</span><br />
+              <a href="./20261210.html#preview">预告与海报</a> ｜ <a href="./20261210.html#record">实况记录</a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Shared Benchmark Task (commented out per user instruction)
+    <hr />
+    <div class="w3-container w3-padding" id="benchmark">
+      <div class="w3-card">
+        <header class="w3-container meng-box-shadow">
+          <h3>系列公共基准题 · Shared Harness Benchmark (5T4 Virtual Screening)</h3>
+        </header>
+        <div class="w3-container seminar-section-body">
+          <p>
+            为横向对比不同基座模型、Agent 客户端（Claude Code / Codex / DeepSeek Harness 等）及上下文规约在真实科研任务中的表现，本系列采用统一的<strong>「FDA 已批准药物库 5T4 靶点老药新用虚拟筛选」</strong>作为公共基准测试题：
+          </p>
+          <div class="seminar-quote-box">
+            <strong>Benchmark Prompt:</strong><br />
+            <code>From a library of FDA-approved drugs, screen a potential inhibitor for the target 5T4 (PDB: 4CNM). You can consult the following publication for methodology: 10.1007/s00894-026-06642-6. Please provide the predicted properties of the molecule, as well as a research report.</code>
+          </div>
+          <ul>
+            <li><strong>靶点结构</strong>：人源癌胚抗原 5T4 胞外 LRR 结构域晶体结构（PDB: <code>4CNM</code>，分辨率 1.75 Å，无共晶小分子配体，需自主识别结合口袋）。</li>
+            <li><strong>方法学参照</strong>：Rohit et al. (2026), <a href="https://doi.org/10.1007/s00894-026-06642-6" target="_blank" rel="noopener"><i>Journal of Molecular Modeling</i> (DOI: 10.1007/s00894-026-06642-6)</a>（多级分子对接筛选 + 分子动力学模拟复核）。</li>
+            <li><strong>首期基准跑通复盘</strong>：详见 <a href="./20261104.html#record">第一期实况记录 §Session 1</a>。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    -->
+
+    <hr />
+
+    <!-- Contact -->
+    <div class="w3-container w3-white" style="margin-top: 16px;">
+      <h2>联系与参与 · Contact</h2>
+      组织与联络：孟祥溪（北京大学肿瘤医院核医学科）<br />
+      Email: <code class="w3-codespan">echo bWVuZ3hpYW5neGlAcGt1LmVkdS5jbg0K | base64 --decode</code>
+    </div>
+
+    <hr />
+    <footer class="w3-container w3-center" style="font-size:9px">
+      Meng Xiangxi, AI4S &amp; Agent Seminar Series; Updated: 20261208.
+    </footer>
+  </div>
 </body>
+
 </html>
