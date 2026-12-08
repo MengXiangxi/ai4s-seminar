@@ -2,10 +2,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="1132" viewBox="0 0 800 1132">
   <defs>
     <style>
-      @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&amp;family=Noto+Sans+SC:wght@400;500;700;900&amp;family=Noto+Serif+SC:wght@900&amp;display=swap');
-      .mono { font-family: 'IBM Plex Mono', 'Consolas', monospace; }
-      .sans { font-family: 'Noto Sans SC', 'Source Han Sans SC', 'Microsoft YaHei', sans-serif; }
-      .serif-heavy { font-family: 'Noto Serif SC', 'Source Han Serif SC', 'SimSun', serif; font-weight: 900; }
+      
+      .mono { font-family: 'Noto Sans Mono CJK SC', 'DejaVu Sans Mono', monospace; }
+      .sans { font-family: 'Noto Sans CJK SC', 'Noto Sans SC', sans-serif; }
+      .serif-heavy { font-family: 'Noto Serif SC', serif; font-weight: 900; }
     </style>
     <clipPath id="poster-bounds">
       <rect x="0" y="0" width="800" height="1132"/>
@@ -99,53 +99,43 @@
     <text x="749" y="561" fill="#787263" class="mono" font-size="9.5" font-weight="500" letter-spacing="1.5" text-anchor="end">TWO SESSIONS · 120 MIN</text>
     <line x1="61" y1="572" x2="749" y2="572" stroke="#191712" stroke-width="1.5"/>
 
-    <!-- ==================== SESSION 01 ==================== -->
-    <use xlink:href="#glyph_0" transform="matrix(24, 0, 0, -24, 60.9, 632)" fill="#1E3FBF"/>
-    <use xlink:href="#glyph_1" transform="matrix(24, 0, 0, -24, 76.9, 632)" fill="#1E3FBF"/>
-    <text x="61" y="650" fill="#787263" class="mono" font-size="8.5" font-weight="600" letter-spacing="1">SESSION 1</text>
+    <!-- ==================== SESSION 01（毕晟团队） ==================== -->
+    <use xlink:href="#glyph_0" transform="matrix(24, 0, 0, -24, 60.9, 632)" fill="#D94226"/>
+    <use xlink:href="#glyph_1" transform="matrix(24, 0, 0, -24, 76.9, 632)" fill="#D94226"/>
+    <text x="61" y="650" fill="#D94226" class="mono" font-size="8.5" font-weight="700" letter-spacing="1">SESSION 1</text>
 
-    <text x="122" y="622" fill="#191712" class="sans" font-size="26" font-weight="900" letter-spacing="3">徐皓玮</text>
-    <text x="122" y="647" fill="#787263" class="sans" font-size="11.5" font-weight="500" letter-spacing="0.5">北京大学医学技术研究院 · 博士生</text>
+    <rect x="118" y="583" width="264" height="104" fill="#EAE4D7" rx="2"/>
+    <rect x="118" y="583" width="4.5" height="104" fill="#D94226"/>
+    <rect x="132" y="592" width="174" height="18" rx="2" fill="#D94226"/>
+    <text x="139" y="604.5" fill="#F2EEE5" class="sans" font-size="9.5" font-weight="700" letter-spacing="1.2">★ 特邀嘉宾 · <tspan class="mono" font-size="9">INVITED GUEST</tspan></text>
+    <text x="132" y="638" fill="#191712" class="sans" font-size="28" font-weight="900" letter-spacing="2">毕晟 <tspan fill="#D94226" font-size="18" font-weight="900" letter-spacing="1">教授</tspan></text>
+    <text x="132" y="657" fill="#191712" class="sans" font-size="11.5" font-weight="700" letter-spacing="0.6">厦门大学材料学院</text>
+    <text x="132" y="679" fill="#191712" class="sans" font-size="13" font-weight="700" letter-spacing="0.3"><tspan fill="#787263" font-size="10.5" font-weight="600">共同主讲 · </tspan>龚玉雷 · 宋卓奇<tspan fill="#787263" font-size="10" font-weight="500">（研究生）</tspan></text>
 
-    <!-- Right Topic Box for Session 01 -->
-    <rect x="398" y="589" width="351" height="68" fill="#EAE4D7" rx="2"/>
-    <rect x="398" y="589" width="4" height="68" fill="#1E3FBF"/>
-    <text x="416" y="612" fill="#1E3FBF" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.6">PRACTICAL DEMO · 补讲实战篇</text>
-    <text x="416" y="639" fill="#191712" class="sans" font-size="17" font-weight="900" letter-spacing="0.8">AI4S 实战<tspan fill="#787263" font-size="12" font-weight="500">（科研工作流与任务实操）</tspan></text>
+    <rect x="398" y="583" width="351" height="50" fill="#EAE4D7" rx="2"/>
+    <rect x="398" y="583" width="4" height="50" fill="#D94226"/>
+    <text x="414" y="602" fill="#D94226" class="mono" font-size="9" font-weight="700" letter-spacing="1.5">TOPIC 01 · MODELS &amp; HARNESS</text>
+    <text x="414" y="623" fill="#191712" class="sans" font-size="15.5" font-weight="900" letter-spacing="0.5">1. 主流模型与 Agent 软件分享</text>
 
-    <line x1="61" y1="675" x2="749" y2="675" stroke="#191712" stroke-width="1.2"/>
+    <rect x="398" y="639" width="351" height="50" fill="#EAE4D7" rx="2"/>
+    <rect x="398" y="639" width="4" height="50" fill="#1E3FBF"/>
+    <text x="414" y="658" fill="#1E3FBF" class="mono" font-size="9" font-weight="700" letter-spacing="1.5">TOPIC 02 · REQUEST ROUND-TRIP</text>
+    <text x="414" y="679" fill="#191712" class="sans" font-size="15.5" font-weight="900" letter-spacing="0.5">2. Agent 单次请求往返链路浅析</text>
 
-    <!-- ==================== SESSION 02 (KEYNOTE SPOTLIGHT) ==================== -->
-    <use xlink:href="#glyph_0" transform="matrix(24, 0, 0, -24, 60.9, 745)" fill="#D94226"/>
-    <use xlink:href="#glyph_2" transform="matrix(24, 0, 0, -24, 76.9, 745)" fill="#D94226"/>
-    <text x="61" y="763" fill="#D94226" class="mono" font-size="8.5" font-weight="700" letter-spacing="1">SESSION 2</text>
+    <line x1="61" y1="700" x2="749" y2="700" stroke="#191712" stroke-width="1.2"/>
 
-    <!-- Highlighted Special Guest Card for Prof. Bi Sheng -->
-    <rect x="118" y="689" width="264" height="82" fill="#EAE4D7" rx="2"/>
-    <rect x="118" y="689" width="4.5" height="82" fill="#D94226"/>
-    <!-- Special Guest Pill Badge -->
-    <rect x="132" y="698" width="174" height="18" rx="2" fill="#D94226"/>
-    <text x="139" y="710.5" fill="#F2EEE5" class="sans" font-size="9.5" font-weight="700" letter-spacing="1.2">★ 特邀嘉宾 · <tspan class="mono" font-size="9">INVITED GUEST</tspan></text>
+    <!-- ==================== SESSION 02（徐皓玮） ==================== -->
+    <use xlink:href="#glyph_0" transform="matrix(24, 0, 0, -24, 60.9, 745)" fill="#1E3FBF"/>
+    <use xlink:href="#glyph_2" transform="matrix(24, 0, 0, -24, 76.9, 745)" fill="#1E3FBF"/>
+    <text x="61" y="763" fill="#1E3FBF" class="mono" font-size="8.5" font-weight="700" letter-spacing="1">SESSION 2</text>
 
-    <!-- Highlighted Name: 毕晟 教授 -->
-    <text x="132" y="744" fill="#191712" class="sans" font-size="28" font-weight="900" letter-spacing="2">毕晟 <tspan fill="#D94226" font-size="18" font-weight="900" letter-spacing="1">教授</tspan></text>
-    <text x="132" y="763" fill="#191712" class="sans" font-size="11.5" font-weight="700" letter-spacing="0.6">厦门大学材料学院</text>
+    <text x="122" y="742" fill="#191712" class="sans" font-size="26" font-weight="900" letter-spacing="3">徐皓玮</text>
+    <text x="122" y="767" fill="#787263" class="sans" font-size="11.5" font-weight="500" letter-spacing="0.5">北京大学医学技术研究院 · 博士生</text>
 
-    <!-- Co-presenting Students -->
-    <text x="122" y="794" fill="#191712" class="sans" font-size="15" font-weight="700" letter-spacing="0.6">
-      <tspan fill="#787263" font-size="11.5" font-weight="600">共同主讲 · </tspan>龚玉雷 · 宋卓奇<tspan fill="#787263" font-size="11" font-weight="500">（课题组研究生）</tspan>
-    </text>
-
-    <!-- Right Topic Cards for Session 02 -->
-    <rect x="398" y="689" width="351" height="52" fill="#EAE4D7" rx="2"/>
-    <rect x="398" y="689" width="4" height="52" fill="#D94226"/>
-    <text x="414" y="709" fill="#D94226" class="mono" font-size="9" font-weight="700" letter-spacing="1.5">TOPIC 01 · MODELS &amp; HARNESS</text>
-    <text x="414" y="730" fill="#191712" class="sans" font-size="15.5" font-weight="900" letter-spacing="0.5">1. 主流模型与 Agent 软件分享</text>
-
-    <rect x="398" y="749" width="351" height="52" fill="#EAE4D7" rx="2"/>
-    <rect x="398" y="749" width="4" height="52" fill="#1E3FBF"/>
-    <text x="414" y="769" fill="#1E3FBF" class="mono" font-size="9" font-weight="700" letter-spacing="1.5">TOPIC 02 · REQUEST ROUND-TRIP</text>
-    <text x="414" y="790" fill="#191712" class="sans" font-size="15.5" font-weight="900" letter-spacing="0.5">2. Agent 单次请求往返链路浅析</text>
+    <rect x="398" y="715" width="351" height="62" fill="#EAE4D7" rx="2"/>
+    <rect x="398" y="715" width="4" height="62" fill="#1E3FBF"/>
+    <text x="414" y="737" fill="#1E3FBF" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.6">PRACTICAL DEMO · 补讲实战篇</text>
+    <text x="414" y="764" fill="#191712" class="sans" font-size="17" font-weight="900" letter-spacing="0.8">AI4S 实战<tspan fill="#787263" font-size="12" font-weight="500">（科研工作流与任务实操）</tspan></text>
 
     <line x1="61" y1="815.5" x2="749" y2="815.5" stroke="#191712" stroke-width="1.5"/>
 
@@ -291,44 +281,8 @@
     <!-- Right Column: Meeting ID + Vector Barcode -->
     <rect x="416" y="928" width="6" height="6" fill="#D94226"/>
     <text x="429" y="935" fill="#191712" class="sans" font-size="10" font-weight="700" letter-spacing="2.2">会议号 <tspan class="mono" font-weight="600">MEETING ID</tspan></text>
-    <text x="416" y="974" fill="#191712" class="sans" font-size="15.5" font-weight="700" letter-spacing="0.6">腾讯会议 <tspan fill="#1E3FBF" class="mono" font-size="22" font-weight="700" letter-spacing="1.8" fill="#787263">***-***-***</tspan></text>
-    <g>
-    <rect x="416" y="995" width="3.5" height="22" fill="#191712"/>
-    <rect x="421.5" y="995" width="1.5" height="22" fill="#191712"/>
-    <rect x="425.5" y="995" width="4" height="22" fill="#191712"/>
-    <rect x="432" y="995" width="1.5" height="22" fill="#191712"/>
-    <rect x="436" y="995" width="1.5" height="22" fill="#191712"/>
-    <rect x="440" y="995" width="3" height="22" fill="#191712"/>
-    <rect x="446" y="995" width="1.5" height="22" fill="#191712"/>
-    <rect x="450" y="995" width="4.5" height="22" fill="#191712"/>
-    <rect x="457" y="995" width="1.5" height="22" fill="#191712"/>
-    <rect x="461" y="995" width="3" height="22" fill="#191712"/>
-    <rect x="466" y="995" width="1.5" height="22" fill="#191712"/>
-    <rect x="470" y="995" width="1.5" height="22" fill="#191712"/>
-    <rect x="474" y="995" width="4" height="22" fill="#191712"/>
-    <rect x="481" y="995" width="1.5" height="22" fill="#191712"/>
-    <rect x="485" y="995" width="3" height="22" fill="#191712"/>
-    <rect x="490" y="995" width="1.5" height="22" fill="#191712"/>
-    <rect x="494" y="995" width="3" height="22" fill="#191712"/>
-    <rect x="500" y="995" width="1.5" height="22" fill="#191712"/>
-    <rect x="504" y="995" width="4.5" height="22" fill="#191712"/>
-    <rect x="511" y="995" width="1.5" height="22" fill="#191712"/>
-    <rect x="515" y="995" width="1.5" height="22" fill="#191712"/>
-    <rect x="519" y="995" width="3" height="22" fill="#191712"/>
-    <rect x="525" y="995" width="1.5" height="22" fill="#191712"/>
-    <rect x="529" y="995" width="4" height="22" fill="#191712"/>
-    <rect x="535" y="995" width="1.5" height="22" fill="#191712"/>
-    <rect x="539" y="995" width="3" height="22" fill="#191712"/>
-    <rect x="544" y="995" width="1.5" height="22" fill="#191712"/>
-    <rect x="548" y="995" width="4.5" height="22" fill="#191712"/>
-    <rect x="555" y="995" width="1.5" height="22" fill="#191712"/>
-    <rect x="559" y="995" width="3" height="22" fill="#191712"/>
-    <rect x="564" y="995" width="1.5" height="22" fill="#191712"/>
-    <rect x="568" y="995" width="1.5" height="22" fill="#191712"/>
-    <rect x="572" y="995" width="3" height="22" fill="#191712"/>
-    <rect x="577" y="995" width="1.5" height="22" fill="#191712"/>
-    <rect x="581" y="995" width="3.5" height="22" fill="#191712"/>
-    </g>
+    <text x="416" y="974" fill="#191712" class="sans" font-size="15.5" font-weight="700" letter-spacing="0.6">腾讯会议 <tspan fill="#1E3FBF" class="sans" font-size="20" font-weight="700" letter-spacing="1">会议号见群内通知</tspan></text>
+    <!-- barcode removed in public version -->
 
     <!-- ==================== CONTACT FOOTER ==================== -->
     <text x="61" y="1072" fill="#191712" class="sans" font-size="10" font-weight="700" letter-spacing="2.2">联系人 <tspan class="mono" font-weight="600">CONTACT</tspan></text>
