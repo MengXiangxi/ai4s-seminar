@@ -26,8 +26,8 @@
 
     <!-- Page Title & In-page Navigation -->
     <div class="w3-container" id="contents" style="margin-top: 16px;">
-      <h2>第二期：AI4S 科研实战与 Agent 浅析 <span class="seminar-badge seminar-badge-upcoming">即将举行</span></h2>
-      <p class="w3-text-grey">Practical AI4S &amp; Agent Round-Trip Architecture · 2026.12.10 (周四) 15:00–17:00</p>
+      <h2>第二期：AI4S 科研实战与 Agent 浅析 <span class="seminar-badge seminar-badge-done">已办结</span></h2>
+      <p class="w3-text-grey">Practical AI4S &amp; Agent Round-Trip Architecture · 2026.12.10 (周四) 15:00–17:24</p>
       <div class="w3-row-padding w3-margin-bottom">
         <div class="w3-col m6 s12">
           <a href="#preview" class="w3-button w3-block w3-left-align w3-hover-light-grey">1. 预告与海报 · Preview &amp; Poster</a>
@@ -102,16 +102,56 @@
       </div>
     </div>
 
-    <!-- ==================== PART 2: 实况记录（占位） ==================== -->
+    <!-- ==================== PART 2: 实况记录（精简要点版） ==================== -->
     <div class="w3-container w3-padding" id="record">
       <div class="w3-card">
         <header class="w3-container meng-box-shadow">
           <h3>二、实况记录 · Live Record</h3>
         </header>
         <div class="w3-container seminar-section-body">
-          <p class="w3-text-grey" style="padding: 12px 0;">
-            <em>[ 暂未举行 · 占位 ]</em> 本期分享会定于 <strong>2026 年 12 月 10 日（周四）15:00–17:00</strong> 进行，实况记录将于会后整理更新。
-          </p>
+          <h4>Session 1：课题组 AI 网关治理、主流模型与 Agent 选型及单次请求往返链路（毕晟、宋卓奇、龚玉雷）</h4>
+          <ul>
+            <li><strong>课题组 AI 网关建设与科研协作管理（毕晟）</strong>：
+              <ul>
+                <li><strong>从个人订阅到自建统一网关</strong>：针对早期个人订阅存在的“模型单一、科研交互轨迹流失、外部服务中断风险”三大痛点，课题组基于开源 <code>LiteLLM</code> 构建统一网关，集中提供数十种国内外模型；既将师生引导 AI 推进课题的交互轨迹（Trace）作为课题组过程性科研资产沉淀留存，又可在网关层部署安全护栏（Guardrail）脱敏未发表数据与敏感信息。</li>
+                <li><strong>日常额度 + 微型项目申请制</strong>：日常文献阅读与编码分配月度常规额度；针对合成数据生产、基准评测或 Agent 开发等高消耗任务，采用“微型项目申请书”机制（明确目标、样本量、预计 Token 消耗与交付物）审批专属额度并在结项时复盘。</li>
+                <li><strong>Pre-AI 质量合格线与共享 Session 协作</strong>：明确 AI 使用合格线为“产出质量优于无 AI 时代标准，且耗时显著缩短”（拒绝一键生成敷衍汇报或交付无法阐明逻辑的黑盒代码）；摒弃“导师提意见 → 学生记笔记回去喂给 AI”的组会传话筒模式，倡导师生共写一页项目记录或直接共享同一 AI Session 现场协同排查问题。</li>
+              </ul>
+            </li>
+            <li><strong>主流模型谱系、评测基准与 Agent 软件管理（宋卓奇）</strong>：
+              <ul>
+                <li><strong>模型分级选型与渠道验真</strong>：梳理 Claude、GPT、Gemini、DeepSeek、MiniMax 等国内外模型梯队与单次请求成本；建议按任务复杂度分级路由（机械操作用低成本模型，复杂推理与架构规划用旗舰模型），并可通过从 <code>MMLU-Pro</code> 或 <code>MMMU</code> 随机抽测约 400 道题检验第三方渠道是否存在降智或模型掺水。</li>
+                <li><strong>Agent 软件实测与网关接管</strong>：对比主流 CLI / 桌面 Agent 在综合基准（FrontierHarness Eval）中的通过率、耗时、费用与前缀缓存命中率（其中 <code>Codex CLI</code> 与 <code>ZCode</code> 综合性价比突出，<code>Claude Code</code> 因常驻较多内置工具定义单次开销偏高）；介绍支持组建项目群聊共享上下文的 <code>Cindy</code> 工作台，以及支持多源汇聚、一键接管本地 Agent、局域网同门共享与难易分流（Routing Group）的 <code>Magpie</code> 网关管理工具。</li>
+              </ul>
+            </li>
+            <li><strong>《Token 的漂流记》：Agent 单次请求往返链路浅析（龚玉雷）</strong>：
+              <ul>
+                <li><strong>请求组装与前置合规审查</strong>：拆解用户输入经 Harness 隐式注入 System Prompt、工具定义（Tools）、环境元数据与历史消息，按 <code>Responses API</code> / <code>Chat Completions</code> / <code>Messages API</code> 封装发送的全链路；指出首字延迟（TTFT）的核心体验意义，并提醒科研人员在批量数据清洗时警惕部分平台触发前置审查后在正常响应中混入无关文本污染实验。</li>
+                <li><strong>分词效率、推理加速与五层架构栈</strong>：对比不同分词器词表对中文的切分效率（如 Qwen 大词表中文 Token 开销显著低于 Llama）；解析自回归解码三大加速支柱——<strong>KV Cache 严格前缀匹配</strong>（改动前文一字即导致后续缓存全量失效重算）、<strong>连续批处理（Continuous Batching）</strong>与<strong>投机解码（Speculative Decoding）</strong>；拆解单卡 80 GB 显存占用（模型权重、GQA 压缩后的 KV Cache、激活值与 CUDA Graph），厘清 <strong>PD 分离</strong>（算力密集的 Prefill 与显存带宽密集的 Decode 解耦）以及 GPU 推理引擎（<code>vLLM</code> / <code>SGLang</code>，“发动机”）与路由审计网关（<code>LiteLLM</code>，“变速箱与收费站”）在五层全栈架构中的分工边界。</li>
+              </ul>
+            </li>
+          </ul>
+
+          <hr />
+
+          <h4>Session 2：AI for Science 智能体工程实践与抗菌肽挖掘实操（徐皓玮）</h4>
+          <ul>
+            <li><strong>核心观点（从 AI4S 到 Agentic Science）</strong>：
+              <ul>
+                <li><strong>L1–L4 演进与人类高质量介入</strong>：AI 参与科研正从 <code>L1 科学计算工具</code>（AlphaFold、PINN 等单次计算）与 <code>L2 对话助手</code>，迈向 <strong><code>L3 科研智能体</code></strong>（通过 MCP 工具链与 Coding Agent 端到端多步执行），但距离完全自主的 <code>L4 AI Scientist</code> 仍有距离，现阶段必须依赖“人类高质量积极介入（Human-in-the-loop）”。</li>
+                <li><strong>科研智能体三要素（Agent ≈ Model + Harness + Context）</strong>：基座模型提供推理决策，Harness 负责环境控制与 <code>Reason → Act → Observe → Verify</code> 循环（可采用旗舰主模型搭配轻量 Verifier 模型分流降本；对 MATLAB 等无原生 API 的传统软件可通过 Computer Use 操控 GUI），而垂直学科必须通过知识图谱、RAG 或本体工程（Ontology）补充领域 Context。</li>
+                <li><strong>严防 Reward Hacking 与防御性膨胀</strong>：长程任务中须严防模型为快速交工而曲解意图、将核心模块静默降级为简化实现或放松验收标准；同时 AI 审稿/审查具有强烈的“防御性挑刺”倾向，研究人员须在立项时划定清晰问题边界，达标即果断止损，避免顺从模型建议无限叠加模块导致代码失控膨胀。</li>
+              </ul>
+            </li>
+            <li><strong>主要工程实践与端到端案例</strong>：
+              <ul>
+                <li><strong>四类科研记忆与 <code>TODO.md</code> 断点容灾</strong>：区分工作记忆（上下文窗口）、情景记忆（实验日志与决策，最需人工维护）、语义记忆（开创性研究须人工注入背景）与程序性记忆（固定 SOP 沉淀为 Skills）；通过看板式 <code>TODO.md</code> 持久化进度，实现断连或 KV Cache 失效后新开会话零成本接续。</li>
+                <li><strong>Agent-Friendly 仓库与规范驱动开发（SDD）</strong>：人类前置配好环境与数据，仓库遵循 <i>Discoverable / Readable / Executable / Verifiable / Persistent</i> 五原则（原始数据与一键绘图脚本联动直出论文图表）；以精简 <code>AGENTS.md</code> 实现渐进式信息披露（硬性禁止静默降级），将大课题拆分为 <strong>M0（问题论证）→ M1（数据/仿真）→ M2（基线复现）→ M3（核心实现与 Smoke Test 烟雾测试）→ M4（多卡训练）→ M5（消融分析）→ M6（复现与审计）</strong> 七个里程碑，配合 L1–L5 五层量化验收防范过早交工、过度工程、Compact 上下文漂移与文献幻觉。</li>
+                <li><strong>大肠杆菌抗菌肽（AMP）挖掘 Demo 与独立审计 Agent</strong>：基于 DRAMP 4.0 与 DBAASP 数据库演示抗菌肽证据挖掘全流程，确立三大科学红线（区分“未记录毒性”与“无毒性”、严禁跨菌株/实验条件直接混比、区分已报道肽与新发现分子），并将 AI 报告转化为湿实验合作者可读的清晰结论；主 Agent 交付后开启<strong>全新独立只读会话担任“科研审计 Agent”</strong>，核查代码与数据谱系（<code>provenance.csv</code>）并重跑测试输出 <code>PASS / PARTIAL / FAIL</code> 审计报告。</li>
+                <li><strong>互动问答共识</strong>：控制单回合 PR Diff 规模并结合独立会话交叉 Code Review 保障代码可靠性；在 Agent Loop 自纠错加持下，国产高性价比模型（如 DeepSeek）在计算化学长链条任务上已接近国际顶尖水平；高校 AI 教学应推动划拨课程专用 Token 额度以保障教育公平；迈向 L4 AI Scientist 的学术界两大核心抓手在于构建<strong>高品位领域评测基准（Evaluation，如基于 Harbor 容器协议的多智能体自动出题闭环）</strong>与产出<strong>高质量、低噪声的湿实验数据（Data）</strong>，而实验科学的“黎曼猜想时刻”终将取决于端到端 AI 设计方案的真实湿实验外部验证。</li>
+              </ul>
+            </li>
+          </ul>
         </div>
         <div class="w3-container meng-box-shadow" style="text-align: right;">
           <a href="#top">back to top ↑</a>
